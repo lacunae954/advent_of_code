@@ -33,4 +33,4 @@ class Solution(BaseSolution):
 
 solution = Solution("input/day01.txt")
 print(solution)
-# Part01: 3600            Part02: 5911            Duration: 174.05 µs
+# Part01: 165807936               Part02: 302342992               Duration: 472.55 µs
